@@ -1,0 +1,2 @@
+Registering with email: test+61@yopmail.com
+Invoice downloaded: invoice.txt
